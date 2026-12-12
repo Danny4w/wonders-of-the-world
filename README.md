@@ -1,7 +1,7 @@
 
 # Team Dream Squad (Kylie Scharf, Kevin Chen, Khushi Bagri, Daniel Bertino, Hamza Hakak)
 
-[![View more here](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&repeat=false&width=180&height=30&lines=View+more+here)](https://danny4w.github.io/csp-tri3/)
+[![View more here](./wonders.svg)](https://danny4w.github.io/csp-tri3/)
 
 
 ### Overview
