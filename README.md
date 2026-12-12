@@ -1,10 +1,7 @@
 
 # Team Dream Squad (Kylie Scharf, Kevin Chen, Khushi Bagri, Daniel Bertino, Hamza Hakak)
 
-### [Our Github Repository](https://github.com/KylieScharf/newportfolio)
-### [Scrum Board 1](https://github.com/KylieScharf/flask_portfolio/projects/2)
-### [Scrum Board 2](https://github.com/KylieScharf/newportfolio/projects/1)
-### [Insights](https://github.com/KylieScharf/flask_portfolio/graphs/contributors)
+[![View more here](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&repeat=false&width=180&height=30&lines=View+more+here)](https://danny4w.github.io/csp-tri3/)
 
 
 ### Overview
