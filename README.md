@@ -1,7 +1,4 @@
-
 # Team Dream Squad (Kylie Scharf, Kevin Chen, Khushi Bagri, Daniel Bertino, Hamza Hakak)
-
-[![View more here](./wonders.svg)](https://danny4w.github.io/csp-tri3/)
 
 
 ### Overview
@@ -10,6 +7,12 @@ Here, you will learn about 3 of the greatest wonders of the world: Area 51, The 
 
 ### Our Website
 <img width="1425" alt="Screen Shot 2021-11-12 at 10 23 48 AM" src="https://user-images.githubusercontent.com/89220092/141516305-61034e0d-e858-4618-971c-6371f71bf8cc.png">
+
+<p align="center">
+  <a href="https://danny4w.github.io/csp-tri3/">
+    <img src="./wonders.svg" alt="View more here">
+  </a>
+</p>
 
 ### Pair Share Journals
 1. [Kylie and Khushi](https://docs.google.com/document/d/1eyTgQhMv7jFi28SIGlwOs3k95a9KklfJFCS0O9pXCzA/edit)
